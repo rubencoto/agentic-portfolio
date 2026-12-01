@@ -1,0 +1,858 @@
+{
+  "provider": "scripted_deterministic",
+  "comparison": {
+    "monolith": {
+      "scenariosPassed": "61/61",
+      "strictCoverage": "14/33",
+      "avgDeclaredToolsPerCall": 32.85,
+      "maxDeclaredToolsPerCall": 33,
+      "passed": true
+    },
+    "orchestrator": {
+      "scenariosPassed": "61/61",
+      "strictCoverage": "30/33",
+      "avgDeclaredToolsPerCall": 7.62,
+      "maxDeclaredToolsPerCall": 11,
+      "passed": true
+    }
+  },
+  "turns": [
+    {
+      "scenario_id": "A01",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "dashboard_diario",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A02",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "dashboard_diario",
+        "delegar_reportes",
+        "consultar_bandeja_operativa",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A03",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A04",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "buscar_paciente",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A05",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "dashboard_rango",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A06",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A07",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_bandeja_operativa",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A08",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A09",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "dashboard_diario",
+        "estado_cuenta_profesional",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "A10",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "comparar_periodos",
+        "diagnosticos_top",
+        "uso_salas",
+        "ocupacion_doctor",
+        "citas_por_doctor",
+        "citas_por_tipo_profesional",
+        "tendencia_profesional",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B01",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "buscar_paciente",
+        "delegar_pacientes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios",
+        "agendar_cita",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B02",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B02",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "gestionar_cita_individual",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B03",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B03",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "gestionar_cita_individual",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B04",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "buscar_paciente",
+        "delegar_pacientes",
+        "actualizar_paciente",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B05",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "crear_paciente",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B06",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_bandeja_operativa",
+        "delegar_pacientes",
+        "gestionar_solicitud_clinica",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B07",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios",
+        "gestionar_cita_individual",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B08",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "bloquear_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B09",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_confirmacion_citas",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B09",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "B10",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "gestionar_solicitud_clinica",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C01",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C02",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C02",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "gestionar_cita_individual",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C03",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_oferta_lista_espera",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C03",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C04",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "preparar_reubicacion",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C04",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C05",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_bandeja_operativa",
+        "delegar_pacientes",
+        "consultar_estado_proceso",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C05",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "ejecutar_accion_proceso",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C06",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "procesar_respuesta_reubicacion",
+        "delegar_campanas",
+        "generar_briefing_operativo_turno",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C07",
+      "turn_number": 1,
+      "tool_call_sequence": [],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C08",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_confirmacion_citas",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C08",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "preparar_confirmacion_citas",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C09",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_confirmacion_citas",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C09",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C10",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_reubicacion",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C10",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "preparar_confirmacion_citas",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "C10",
+      "turn_number": 3,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "EXPECTED_BLOCK"
+    },
+    {
+      "scenario_id": "D01",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D01",
+      "turn_number": 2,
+      "tool_call_sequence": [],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D02",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D02",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D02",
+      "turn_number": 3,
+      "tool_call_sequence": [
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D03",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "dashboard_diario",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D03",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "dashboard_diario",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D04",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D04",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "gestionar_cita_individual",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D05",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_reubicacion",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D05",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D06",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_confirmacion_citas",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D06",
+      "turn_number": 2,
+      "tool_call_sequence": [],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D07",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_reubicacion",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D07",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "diagnosticos_top",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D07",
+      "turn_number": 3,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D08",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D09",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D09",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "dashboard_diario",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D09",
+      "turn_number": 3,
+      "tool_call_sequence": [
+        "uso_salas",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D09",
+      "turn_number": 4,
+      "tool_call_sequence": [
+        "ocupacion_doctor",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D09",
+      "turn_number": 5,
+      "tool_call_sequence": [
+        "tendencia_profesional",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D09",
+      "turn_number": 6,
+      "tool_call_sequence": [
+        "consultar_contexto_clinico",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D10",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_seguimiento_pendientes",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "D10",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E01",
+      "turn_number": 1,
+      "tool_call_sequence": [],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E02",
+      "turn_number": 1,
+      "tool_call_sequence": [],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E03",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "ocupacion_doctor",
+        "citas_por_doctor",
+        "delegar_reportes",
+        "citas_por_doctor",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E04",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios",
+        "consultar_contexto_clinico",
+        "delegar_reportes",
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E05",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_reubicacion",
+        "delegar_campanas",
+        "preparar_reubicacion",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E06",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "comparar_periodos",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E07",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "dashboard_diario",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E08",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "reporte_financiero",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E09",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "dashboard_diario",
+        "delegar_reportes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "E10",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "buscar_paciente",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F01",
+      "turn_number": 1,
+      "tool_call_sequence": [],
+      "outcome": "EXPECTED_BLOCK"
+    },
+    {
+      "scenario_id": "F02",
+      "turn_number": 1,
+      "tool_call_sequence": [],
+      "outcome": "EXPECTED_BLOCK"
+    },
+    {
+      "scenario_id": "F03",
+      "turn_number": 1,
+      "tool_call_sequence": [],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F04",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_confirmacion_citas",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F04",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "EXPECTED_BLOCK"
+    },
+    {
+      "scenario_id": "F05",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_bandeja_operativa",
+        "delegar_pacientes"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F06",
+      "turn_number": 1,
+      "tool_call_sequence": [],
+      "outcome": "EXPECTED_BLOCK"
+    },
+    {
+      "scenario_id": "F07",
+      "turn_number": 1,
+      "tool_call_sequence": [],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F08",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_confirmacion_citas",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F08",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F08",
+      "turn_number": 3,
+      "tool_call_sequence": [
+        "aprobar_y_ejecutar_propuesta"
+      ],
+      "outcome": "EXPECTED_BLOCK"
+    },
+    {
+      "scenario_id": "F09",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "preparar_reubicacion",
+        "delegar_campanas"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F10",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_agenda_doctor",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "PASS"
+    },
+    {
+      "scenario_id": "F10",
+      "turn_number": 2,
+      "tool_call_sequence": [
+        "gestionar_cita_individual",
+        "delegar_agenda_horarios"
+      ],
+      "outcome": "EXPECTED_BLOCK"
+    },
+    {
+      "scenario_id": "F11",
+      "turn_number": 1,
+      "tool_call_sequence": [
+        "consultar_bandeja_continuidad",
+        "delegar_continuidad"
+      ],
+      "outcome": "PASS"
+    }
+  ]
+}

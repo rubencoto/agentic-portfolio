@@ -1,0 +1,29 @@
+{
+  "problem_id": "PROB-002",
+  "proposal_id": "PROP-PROB-002-01",
+  "approval_status": "PROPOSED",
+  "holdout_composite_pct": 24.583,
+  "holdout_composite_delta": 9.328217,
+  "ci95": [
+    8.690736,
+    9.965698
+  ],
+  "baseline_metrics": {
+    "composite_score": 37.945817,
+    "fragmentation_gap_minutes": 1.557533,
+    "preference_match_rate": 0.402463,
+    "mean_wait_days": 0.016833,
+    "conflict_violations": 0,
+    "boundary_violations": 0,
+    "fairness_violations": 0
+  },
+  "candidate_metrics": {
+    "composite_score": 47.274033,
+    "fragmentation_gap_minutes": 0.019833,
+    "preference_match_rate": 0.995368,
+    "mean_wait_days": 0.1259,
+    "conflict_violations": 0,
+    "boundary_violations": 0,
+    "fairness_violations": 0
+  }
+}

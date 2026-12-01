@@ -1,19 +1,23 @@
+# CintIA · Clinical operations
 
-# Multi-agent assistant
+CintIA has two audiences. Patients use WhatsApp to request, confirm or reschedule an appointment. Clinic staff use a web copilot to inspect the schedule, look up requests and prepare operational changes. TypeScript and Node.js connect the Claude API to SGC tools. Twilio handles WhatsApp and Redis holds conversation and pending-proposal state.
 
-Four specialists handle reports, dispute intake, identity and support, and operations. The orchestrator chooses a specialist and that specialist chooses from its tool set. The comparison mode uses one generalist with all 30 tools.
+### A schedule change from request to approval
 
-```sh
-portfolio assistant chat --trace --turn "Open dispute" --turn "ACCT-002" --turn "duplicate" --turn "yes"
-portfolio assistant chat --role analyst --trace --turn "Review case CASE-002"
-portfolio assistant eval
-```
+When a clinician becomes unavailable, the scheduling specialist checks the affected agenda and conflicts. The campaigns specialist can prepare a relocation workflow. Staff review the proposed change, and approval is tied to the pending proposal. A trace in the web UI shows delegation and tool calls.
 
-The first call shows the missing fields, the action presented for confirmation, and the final case ID. You can answer `no` to cancel a ready action or `cancel` during intake. Trace entries include masking decisions, routing, authorization, confirmation, and API outcomes.
+| Specialist | Work in SGC |
+| --- | --- |
+| Reporting | Retrieves occupancy, room usage and period comparisons from reporting tools. |
+| Scheduling | Checks clinician availability, conflicts and individual appointments. |
+| Patient operations | Handles administrative records and the request inbox with role-scoped access. |
+| Campaigns | Prepares confirmations, waitlist offers, relocation and follow-up workflows. |
+| Continuity | Surfaces follow-up orders and prerequisite alerts for reception. |
 
-- [catalog.py](catalog.py) defines tool contracts, access levels, and domain phrases.
-- [assistant.py](assistant.py) implements routing, deterministic confirmations, and typed field collection.
-- [api.py](api.py) implements the synthetic endpoints and enforces role and record ownership checks.
-- [evaluation.py](evaluation.py) contains the 60 fixtures, expected outcomes, and both routing runs.
+The separate analytics agent runs read-only reports with the requesting user's authorization. The relocation agent prepares and checks proposals for a clinician's absence. On the patient side, pre-visit intake captures consent and routes warning signs to staff.
 
-PII filters recognize email addresses, North American phone patterns, and common digit patterns. The injection and topic filters use a small published vocabulary. Use the provided synthetic identifiers and prompts when experimenting with either provider mode.
+### What the routing evaluation measured
+
+Both the single-agent and orchestrated architectures passed 61 of 61 scripted scenarios. The single-agent route exposed 32.85 tool definitions per call on average. Delegation reduced that to 7.62. Strict schema coverage was 14 of 33 tools versus 30 of 33. The audit installs SGC test doubles and uses deterministic model responses. These figures measure routing and tool contracts in that harness.
+
+[Inspect the audit results](evidence.json)

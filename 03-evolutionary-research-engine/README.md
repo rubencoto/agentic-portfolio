@@ -1,20 +1,18 @@
+# SGC Research Lab · Clinic scheduling
 
-# Evolutionary research engine
+The lab investigates changes to SGC before they reach clinic staff. Research roles formulate hypotheses and examine failure cases. A deterministic Python engine mutates and recombines candidate policies, ranks trade-offs and stores experiment history in SQLite. Evaluation budgets and checkpoints allow a search to resume. An integration proposal moves a reproduced finding into human review.
 
-Tune the priority formula in a discrete-day credit-dispute queue with variable arrivals and analyst capacity. All workloads are deterministic draws from synthetic seeds. Cases carry an arrival day, a synthetic completion target, an urgency flag, and a work estimate. The simulator runs through the tail of the queue and measures late cases, overall resolution time, and urgent resolution time.
+### Scheduling pilot · PROB-002
 
-```sh
-portfolio research --db artifacts/search.sqlite run --budget 24
-portfolio research --db artifacts/search.sqlite run --budget 96
-portfolio research --db artifacts/search.sqlite status
-portfolio research --db artifacts/search.sqlite validate
-```
+The pilot ranked appointment slots in a synthetic clinic simulator. It evaluated competing policies against the existing scheduling baseline on separate development, validation and holdout workloads. The selected policy balanced patient preferences with gaps between appointments.
 
-The evaluation budget counts total unique policies including FIFO. The second invocation resumes the same checkpoint until it reaches 96. Use `--seconds` to add a soft time cap for one invocation. The cap is checked between trials.
+| Held-out metric | Baseline | Selected policy |
+| --- | ---: | ---: |
+| Composite score | 37.95 | 47.27 |
+| Preference match | 40.25% | 99.54% |
+| Average schedule gap, minutes | 1.56 | 0.02 |
+| Mean wait, days | 0.017 | 0.126 |
 
-Selection preserves diverse points on the training Pareto front using crowding distance. A fixed weighted score normalized against FIFO selects one policy from that front. Validation evaluates that selected policy and FIFO on a separate set of 24 paired seeds, then computes 3,000 bootstrap resamples per metric and paired Cohen's dᶻ. Positive deltas favor the selected policy.
+The composite score improved 24.6%, with zero recorded conflicts, boundary violations or fairness violations. Preference matching improved while average wait increased. The evaluator reproduced the result, and the lab submitted an integration proposal for human review. The measurements describe simulated appointments.
 
-- [engine.py](engine.py) contains the search, training and holdout split, and checkpoint transactions.
-- [pareto.py](pareto.py) implements dominance, fronts, and crowding.
-- [simulator.py](simulator.py) implements workload generation and queue execution.
-- [statistics.py](statistics.py) calculates paired interval estimates and standardized effects.
+[Inspect the proposal and holdout metrics](evidence.json)
