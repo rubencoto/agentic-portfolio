@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sgc.local/schemas/evaluation-result.schema.json",
+  "title": "SGC Deterministic Evaluation Result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "runId",
+    "kind",
+    "timestampUtc",
+    "gitCommit",
+    "gitBranch",
+    "workingTreeDirty",
+    "scope",
+    "checks",
+    "overallPassed"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "runId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["baseline", "candidate"]
+    },
+    "timestampUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "gitCommit": {
+      "type": "string",
+      "minLength": 7
+    },
+    "gitBranch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "workingTreeDirty": {
+      "type": "boolean"
+    },
+    "scope": {
+      "type": "string",
+      "enum": ["repo-rules", "backend-module", "frontend", "whatsapp-agent"]
+    },
+    "module": {
+      "type": ["string", "null"]
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "command",
+          "workingDirectory",
+          "exitCode",
+          "durationMs",
+          "passed",
+          "testCounts"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "command": {
+            "type": "string",
+            "minLength": 1
+          },
+          "workingDirectory": {
+            "type": "string",
+            "minLength": 1
+          },
+          "exitCode": {
+            "type": "integer"
+          },
+          "durationMs": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "passed": {
+            "type": "boolean"
+          },
+          "blockedReason": {
+            "type": ["string", "null"]
+          },
+          "testCounts": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["total", "passed", "failed", "skipped"],
+            "properties": {
+              "total": { "type": "integer", "minimum": 0 },
+              "passed": { "type": "integer", "minimum": 0 },
+              "failed": { "type": "integer", "minimum": 0 },
+              "skipped": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "outputExcerpt": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "overallPassed": {
+      "type": "boolean"
+    }
+  }
+}

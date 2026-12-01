@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sgc.local/schemas/experiment-report.schema.json",
+  "title": "SGC Improvement Cycle Experiment Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "cycleId",
+    "timestampUtc",
+    "branch",
+    "baseCommit",
+    "orchestratorModel",
+    "modelsUsed",
+    "targetComponent",
+    "hypothesis",
+    "acceptanceCriteria",
+    "baselineResultPath",
+    "candidateResultPath",
+    "reviewerVerdict",
+    "evaluatorVerdict",
+    "decision",
+    "terminationReason",
+    "loopBProposalPaths",
+    "verifiedLessonsAdded"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "cycleId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestampUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "branch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseCommit": {
+      "type": "string",
+      "minLength": 7
+    },
+    "candidateWorkspace": {
+      "type": ["string", "null"]
+    },
+    "orchestratorModel": {
+      "type": "string",
+      "minLength": 1
+    },
+    "modelsUsed": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "targetComponent": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hypothesis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "acceptanceCriteria": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "baselineResultPath": {
+      "type": "string",
+      "minLength": 1
+    },
+    "candidateResultPath": {
+      "type": ["string", "null"]
+    },
+    "filesChanged": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "reviewerVerdict": {
+      "type": "string",
+      "enum": ["APPROVE", "CHANGES_REQUIRED", "REJECT", "SKIPPED"]
+    },
+    "evaluatorVerdict": {
+      "type": "string",
+      "enum": ["PASS", "FAIL", "BLOCKED", "SKIPPED"]
+    },
+    "decision": {
+      "type": "string",
+      "enum": ["ACCEPTED_PENDING_HUMAN_MERGE", "REJECTED", "HALTED"]
+    },
+    "iterationsAttempted": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "terminationReason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "loopBProposalPaths": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "verifiedLessonsAdded": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

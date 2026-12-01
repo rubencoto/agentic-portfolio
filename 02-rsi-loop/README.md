@@ -2,13 +2,23 @@
 
 The recursive self-improvement workflow works on the clinical application itself. Loop A tests a proposed code change. Loop B uses the findings to propose changes to the engineering process. A human decides whether to merge a candidate or apply a change to the workflow.
 
-| Role | Responsibility |
-| --- | --- |
-| Architect | Selects a bounded change and defines acceptance criteria and evaluation scopes. |
-| Builder | Implements the candidate in an isolated worktree. |
-| Reviewer | Inspects the patch and reports defects before acceptance. |
-| Evaluator | Executes the scoped checks and compares the candidate with the baseline. |
-| Improver | Records lessons and proposes changes to instructions or checks for human review. |
+| Role | Charter | Responsibility |
+| --- | --- | --- |
+| Architect | [agents/architect.md](agents/architect.md) | Selects a bounded change and defines acceptance criteria and evaluation scopes. |
+| Builder | [agents/builder.md](agents/builder.md) | Implements the candidate in an isolated worktree. |
+| Reviewer | [agents/reviewer.md](agents/reviewer.md) | Inspects the patch and reports defects before acceptance. |
+| Evaluator | [agents/evaluator.md](agents/evaluator.md) | Executes the scoped checks and compares the candidate with the baseline. |
+| Improver | [agents/improver.md](agents/improver.md) | Records lessons and proposes changes to instructions or checks for human review. |
+
+### Inspect the real framework files
+
+Because the RSI loop is driven by explicit Markdown role charters, a 10-phase orchestration skill, and JSON-Schema-validated artifacts (no client source code), the actual framework files are included here:
+
+- **10-phase orchestration engine:** [SKILL.md](SKILL.md) — defines Loop A (task execution) + Loop B (meta-improvement), model tiering, clinical safety boundaries, and mandatory human approval gates.
+- **Role charters:** [architect.md](agents/architect.md), [builder.md](agents/builder.md), [reviewer.md](agents/reviewer.md), [evaluator.md](agents/evaluator.md), [improver.md](agents/improver.md) — strict separation of duties (Builder never reviews or evaluates its own code).
+- **JSON Schemas (Draft 2020-12):** [evaluation-result.schema.json](schemas/evaluation-result.schema.json), [experiment-report.schema.json](schemas/experiment-report.schema.json), [improvement-proposal.schema.json](schemas/improvement-proposal.schema.json).
+- **Programmatic workflow:** [workflows/improvement_cycle.py](workflows/improvement_cycle.py) — Python orchestration script (`phase`, `agent`, `workspace="share"`).
+- **Recorded cycle & Loop B proposal artifacts (paths sanitized):** [examples/cycle-007.json](examples/cycle-007.json), [examples/proposal-007.json](examples/proposal-007.json), [examples/cycle-010.md](examples/cycle-010.md).
 
 ### A real cycle · CintIA routing
 
