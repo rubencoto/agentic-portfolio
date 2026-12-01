@@ -1,10 +1,10 @@
 # Agentic systems built for SGC/CDM
 
-I built these systems at **TuCitaOnline** for **SGC/CDM**, a multispecialty clinical management platform, and its operations assistant, **CintIA**. Each project page follows a concrete workflow and includes evidence from the SGC implementation.
+I built these systems for **SGC/CDM**, a multispecialty clinical management platform, and its operations assistant, **CintIA**. Each project page follows a concrete workflow and includes evidence from the SGC implementation.
 
 [![CintIA displays a recurring schedule proposal and the staff approval button](01-multi-agent-assistant/media/schedule-proposal.png)](01-multi-agent-assistant/media/cintia-scheduling.mp4)
 
-In this **SGC/CDM** demonstration for **TuCitaOnline**, **CintIA** presents a recurring schedule change so reception can request an adjustment or approve it. The screen uses demo records. [Watch the 24-second clip](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-scheduling.mp4).
+In this **SGC/CDM** demonstration, **CintIA** presents a recurring schedule change so reception can request an adjustment or approve it. The screen uses demo records. [Watch the 24-second clip](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-scheduling.mp4).
 
 | System | What I used it for | Evidence |
 | --- | --- | --- |
