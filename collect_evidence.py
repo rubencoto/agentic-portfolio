@@ -67,7 +67,12 @@ def collect(sgc):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sgc_checkout", type=Path)
-    sgc_checkout = parser.parse_args().sgc_checkout.resolve()
+    parser.add_argument(
+        "--output-dir", type=Path, default=ROOT,
+        help="Directory for exported evidence (default: this portfolio checkout).",
+    )
+    args = parser.parse_args()
+    sgc_checkout = args.sgc_checkout.resolve()
     required_files = (
         "whatsapp-agent/evals/cintia-admin-audit.ts",
         ".agents/experiments/cycle-007.json",
@@ -79,6 +84,8 @@ if __name__ == "__main__":
             parser.error(f"SGC checkout is missing a required input: {source}")
 
     for project, result in collect(sgc_checkout).items():
-        (ROOT / project / "evidence.json").write_text(
+        project_dir = args.output_dir / project
+        project_dir.mkdir(parents=True, exist_ok=True)
+        (project_dir / "evidence.json").write_text(
             json.dumps(result, indent=2) + "\n", encoding="utf-8"
         )

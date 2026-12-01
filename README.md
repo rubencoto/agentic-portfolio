@@ -27,7 +27,7 @@ python showcase.py research
 The scenario view prints the tool calls and outcome for each recorded turn. The RSI and research views show the original cycle decision and measured pilot results. The production implementation stays in the private SGC repository. Maintainers with an SGC checkout and its Node dependencies installed can regenerate all three evidence files with Python 3.10+:
 
 ```sh
-python collect_evidence.py /path/to/SGC
+python collect_evidence.py /path/to/SGC --output-dir artifacts/evidence
 ```
 
-The collector runs the real CintIA scripted audit and reads the recorded RSI decision and research proposal. It exports only the fields listed in the collector.
+The collector runs the real CintIA scripted audit and reads the recorded RSI decision and research proposal. It exports only the fields listed in the collector. The example writes to an ignored directory so you can inspect the exports before replacing the published evidence.
