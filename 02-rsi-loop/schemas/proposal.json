@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_run",
+    "from_policy",
+    "from_revision",
+    "to_policy",
+    "rationale"
+  ],
+  "properties": {
+    "source_run": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "from_policy": {
+      "const": "broad"
+    },
+    "from_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "to_policy": {
+      "const": "qualified"
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

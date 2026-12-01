@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "policy",
+    "policy_revision",
+    "objective"
+  ],
+  "properties": {
+    "policy": {
+      "enum": [
+        "broad",
+        "qualified"
+      ]
+    },
+    "policy_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

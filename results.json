@@ -1,0 +1,446 @@
+{
+  "assistant": {
+    "modes": {
+      "multi": {
+        "categories": {
+          "catalog": 25,
+          "guardrails": 15,
+          "routing": 8,
+          "workflows": 12
+        },
+        "failures": [],
+        "passed": 60,
+        "routing_steps": 103,
+        "trace_steps": 307,
+        "writes": 6
+      },
+      "single": {
+        "categories": {
+          "catalog": 25,
+          "guardrails": 15,
+          "routing": 4,
+          "workflows": 12
+        },
+        "failures": [
+          {
+            "actual": [
+              "clarify"
+            ],
+            "expected": [
+              "ok"
+            ],
+            "scenario": "status-case",
+            "tool": null
+          },
+          {
+            "actual": [
+              "clarify"
+            ],
+            "expected": [
+              "ok"
+            ],
+            "scenario": "status-freeze",
+            "tool": null
+          },
+          {
+            "actual": [
+              "clarify"
+            ],
+            "expected": [
+              "ok"
+            ],
+            "scenario": "status-dispute-file",
+            "tool": null
+          },
+          {
+            "actual": [
+              "clarify"
+            ],
+            "expected": [
+              "ok"
+            ],
+            "scenario": "status-freeze-question",
+            "tool": null
+          }
+        ],
+        "passed": 56,
+        "routing_steps": 52,
+        "trace_steps": 248,
+        "writes": 6
+      }
+    },
+    "scenarios": 60
+  },
+  "research": {
+    "holdout": {
+      "evaluated": 96,
+      "holdout_seeds": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023
+      ],
+      "metrics": {
+        "late_rate": {
+          "baseline": 0.086631,
+          "candidate": 0.015471,
+          "ci95": [
+            0.054413,
+            0.087425
+          ],
+          "cohen_dz": 1.660862,
+          "improvement": 0.07116,
+          "pairs": 24
+        },
+        "mean_days": {
+          "baseline": 2.695657,
+          "candidate": 2.734183,
+          "ci95": [
+            -0.079087,
+            0.002351
+          ],
+          "cohen_dz": -0.370527,
+          "improvement": -0.038526,
+          "pairs": 24
+        },
+        "urgent_mean_days": {
+          "baseline": 2.835987,
+          "candidate": 0.338622,
+          "ci95": [
+            2.206215,
+            2.786866
+          ],
+          "cohen_dz": 3.331858,
+          "improvement": 2.497366,
+          "pairs": 24
+        }
+      },
+      "selected_genes": [
+        2,
+        2,
+        0,
+        1
+      ]
+    },
+    "training": {
+      "evaluated": 96,
+      "pareto_front": [
+        {
+          "genes": [
+            4,
+            4,
+            2,
+            5
+          ],
+          "objectives": [
+            0.019778,
+            2.574788,
+            0.726916
+          ]
+        },
+        {
+          "genes": [
+            2,
+            3,
+            1,
+            2
+          ],
+          "objectives": [
+            0.020202,
+            2.581918,
+            0.52678
+          ]
+        },
+        {
+          "genes": [
+            5,
+            4,
+            2,
+            5
+          ],
+          "objectives": [
+            0.019778,
+            2.586526,
+            0.603122
+          ]
+        },
+        {
+          "genes": [
+            4,
+            4,
+            1,
+            2
+          ],
+          "objectives": [
+            0.01936,
+            2.599784,
+            0.209719
+          ]
+        },
+        {
+          "genes": [
+            5,
+            3,
+            1,
+            2
+          ],
+          "objectives": [
+            0.01936,
+            2.600697,
+            0.123206
+          ]
+        },
+        {
+          "genes": [
+            4,
+            4,
+            0,
+            2
+          ],
+          "objectives": [
+            0.017256,
+            2.605488,
+            0.190751
+          ]
+        },
+        {
+          "genes": [
+            5,
+            3,
+            0,
+            5
+          ],
+          "objectives": [
+            0.016835,
+            2.615777,
+            0.607259
+          ]
+        },
+        {
+          "genes": [
+            5,
+            2,
+            2,
+            2
+          ],
+          "objectives": [
+            0.023571,
+            2.601642,
+            0.108011
+          ]
+        },
+        {
+          "genes": [
+            1,
+            4,
+            1,
+            2
+          ],
+          "objectives": [
+            0.01936,
+            2.595723,
+            0.76062
+          ]
+        },
+        {
+          "genes": [
+            4,
+            1,
+            1,
+            2
+          ],
+          "objectives": [
+            0.020627,
+            2.581744,
+            0.155298
+          ]
+        },
+        {
+          "genes": [
+            5,
+            2,
+            3,
+            3
+          ],
+          "objectives": [
+            0.022308,
+            2.547103,
+            0.327257
+          ]
+        },
+        {
+          "genes": [
+            5,
+            3,
+            0,
+            1
+          ],
+          "objectives": [
+            0.022727,
+            2.602568,
+            0.028362
+          ]
+        },
+        {
+          "genes": [
+            5,
+            2,
+            2,
+            4
+          ],
+          "objectives": [
+            0.02062,
+            2.572456,
+            0.443913
+          ]
+        },
+        {
+          "genes": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "objectives": [
+            0.022306,
+            2.601732,
+            0.030122
+          ]
+        },
+        {
+          "genes": [
+            2,
+            2,
+            0,
+            1
+          ],
+          "objectives": [
+            0.017256,
+            2.605488,
+            0.190751
+          ]
+        },
+        {
+          "genes": [
+            4,
+            3,
+            2,
+            4
+          ],
+          "objectives": [
+            0.020199,
+            2.56951,
+            0.608175
+          ]
+        },
+        {
+          "genes": [
+            4,
+            3,
+            4,
+            4
+          ],
+          "objectives": [
+            0.023575,
+            2.52964,
+            0.720601
+          ]
+        },
+        {
+          "genes": [
+            5,
+            1,
+            0,
+            0
+          ],
+          "objectives": [
+            0.024832,
+            2.600469,
+            0.001953
+          ]
+        }
+      ],
+      "pareto_size": 18,
+      "selected_policy": {
+        "aging": 1,
+        "deadline": 2,
+        "small_case": 0,
+        "urgency": 2
+      },
+      "training_baseline": {
+        "late_rate": 0.072257,
+        "mean_days": 2.585535,
+        "urgent_mean_days": 2.679722
+      },
+      "training_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "training_selected": {
+        "late_rate": 0.017256,
+        "mean_days": 2.605488,
+        "urgent_mean_days": 0.190751
+      }
+    }
+  },
+  "rsi": {
+    "after_approval": {
+      "baseline": {
+        "correct": 10,
+        "false_positives": 0,
+        "identity_misses": 2,
+        "total": 16
+      },
+      "candidate": {
+        "correct": 16,
+        "false_positives": 0,
+        "identity_misses": 0,
+        "total": 16
+      },
+      "would_promote": true
+    },
+    "before_approval": {
+      "baseline": {
+        "correct": 10,
+        "false_positives": 0,
+        "identity_misses": 2,
+        "total": 16
+      },
+      "candidate": {
+        "correct": 15,
+        "false_positives": 1,
+        "identity_misses": 0,
+        "total": 16
+      },
+      "would_promote": false
+    },
+    "final_policy": "qualified",
+    "unapproved_apply_rejected": true
+  }
+}
