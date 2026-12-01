@@ -67,7 +67,18 @@ def collect(sgc):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sgc_checkout", type=Path)
-    for project, result in collect(parser.parse_args().sgc_checkout.resolve()).items():
+    sgc_checkout = parser.parse_args().sgc_checkout.resolve()
+    required_files = (
+        "whatsapp-agent/evals/cintia-admin-audit.ts",
+        ".agents/experiments/cycle-007.json",
+        "research/integration-proposals/prop-prob-002-01.json",
+    )
+    for relative_path in required_files:
+        source = sgc_checkout / relative_path
+        if not source.is_file():
+            parser.error(f"SGC checkout is missing a required input: {source}")
+
+    for project, result in collect(sgc_checkout).items():
         (ROOT / project / "evidence.json").write_text(
             json.dumps(result, indent=2) + "\n", encoding="utf-8"
         )
