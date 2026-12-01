@@ -3,6 +3,8 @@
 
 Three runnable Python systems for a synthetic credit-dispute bureau. The portfolio covers tool orchestration, evidence-driven changes to an agent workflow, and evolutionary search under an evaluation budget.
 
+[![CI](https://github.com/rubencoto/agentic-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/rubencoto/agentic-portfolio/actions/workflows/ci.yml)
+
 | Project | What to look at | Reproduced result |
 | --- | --- | --- |
 | [01 · Multi-agent assistant](01-multi-agent-assistant/) | An orchestrator delegates to four specialists across 30 mock API tools. Write actions require deterministic confirmation. | **60/60** scenarios passed with specialist routing vs **56/60** with one generalist. |
@@ -98,7 +100,7 @@ Improvement is FIFO minus the selected policy. The selected policy resolved urge
 
 ## Reproduce the evidence
 
-[results.json](results.json) contains the scenario outcomes, approval-gate check, training Pareto front, and full-precision holdout statistics. To regenerate the checked-in file from temporary, clean databases:
+[results.json](results.json) contains the scenario outcomes, approval-gate check, training Pareto front, and full-precision holdout statistics. CI runs the tests and regenerates the evidence on Python 3.11, 3.12, and 3.13. To regenerate the checked-in file from temporary, clean databases:
 
 ```sh
 python -m agentic_portfolio results --write results.json
