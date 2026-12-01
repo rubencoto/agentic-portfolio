@@ -2,9 +2,9 @@
 
 I built these systems for **SGC/CDM**, a multispecialty clinical management platform, and its operations assistant, **CintIA**. Each project page follows a concrete workflow and includes evidence from the SGC implementation.
 
-[![CintIA displays a recurring schedule proposal and the staff approval button](01-multi-agent-assistant/media/schedule-proposal.png)](01-multi-agent-assistant/media/cintia-scheduling.mp4)
+[![CintIA multi-agent delegation trace showing Agenda y horarios and Campañas specialists](01-multi-agent-assistant/media/cintia-trace-expanded.png)](01-multi-agent-assistant/media/cintia-demo.mp4)
 
-In this **SGC/CDM** demonstration, **CintIA** presents a recurring schedule change so reception can request an adjustment or approve it. The screen uses demo records. [Watch the 24-second clip](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-scheduling.mp4).
+In this **SGC/CDM** demonstration, **CintIA** delegates a clinician-absence request across the **Agenda y horarios** and **Campañas** specialists, renders a WhatsApp relocation preview for human approval, and queues the offers only after staff confirm. The UI runs on synthetic demonstration records. [Watch the 22-second walkthrough (MP4)](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-demo.mp4).
 
 | System | What I used it for | Evidence |
 | --- | --- | --- |

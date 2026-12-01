@@ -22,11 +22,18 @@ Both the single-agent and orchestrated architectures passed 61 of 61 scripted sc
 
 [Inspect the audit results](evidence.json)
 
-### Walkthrough · From a request to staff approval
+### Walkthrough · From a clinician-absence request to staff approval
 
-[![CintIA staff approval in SGC/CDM](media/schedule-proposal.png)](media/cintia-scheduling.mp4)
+[![CintIA multi-agent trace in SGC/CDM](media/cintia-trace-expanded.png)](media/cintia-demo.mp4)
 
-The 24-second silent excerpt shows **CintIA** inside **SGC/CDM**'s Spanish-language clinical interface using demonstration records. At about 18 seconds, a recurring schedule proposal shows two affected appointments and offers reception the choice to request revisions or confirm. [Play the MP4](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-scheduling.mp4).
+The 22-second silent capture records the actual **CintIA** React interface in **SGC/CDM** using synthetic demonstration data: the orchestrator delegates to **Agenda y horarios** and **Campañas**, streams the reasoning and tool trace, renders the WhatsApp relocation preview, and waits for explicit staff confirmation before queueing any messages. [Play the MP4](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-demo.mp4).
+
+| Step | Screenshot |
+| --- | --- |
+| **1. Workspace & operational radar** — Pending items, autonomy mode (`Pedir confirmación`) and quick actions | ![CintIA workspace home](media/cintia-home.png) |
+| **2. Multi-agent delegation trace** — Live reasoning and specialist calls (`Agenda y horarios`, `Campañas`) | ![CintIA multi-agent delegation trace](media/cintia-trace-expanded.png) |
+| **3. Human-in-the-loop proposal** — WhatsApp template preview, 3 synthetic cases, and `Pedir ajuste` / `Confirmar y enviar ahora` | ![CintIA relocation proposal card](media/cintia-proposal.png) |
+| **4. Post-approval execution** — Queued in local HTTP simulation mode with per-patient status details | ![CintIA approved execution card](media/cintia-executed.png) |
 
 ### Audit replay · A cancellation opens a waitlist slot
 
