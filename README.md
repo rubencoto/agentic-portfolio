@@ -14,7 +14,7 @@ In this **SGC/CDM** demonstration, **CintIA** delegates a clinician-absence requ
 
 ### Explore the recorded runs
 
-From a clone of this repository, run:
+From the root of a local clone, run the commands below. The showcase uses only the Python standard library, so there are no packages to install.
 
 ```sh
 python showcase.py cintia
