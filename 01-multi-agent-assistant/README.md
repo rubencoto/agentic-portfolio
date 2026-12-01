@@ -24,9 +24,9 @@ Both the single-agent and orchestrated architectures passed 61 of 61 scripted sc
 
 ### Walkthrough · From a request to staff approval
 
-[![Staff approval in the TuCitaOnline demonstration](media/schedule-proposal.png)](media/cintia-scheduling.mp4)
+[![CintIA staff approval in SGC/CDM for TuCitaOnline](media/schedule-proposal.png)](media/cintia-scheduling.mp4)
 
-The 24-second silent excerpt shows the Spanish-language product interface using demonstration records. At about 18 seconds, a recurring schedule proposal shows two affected appointments and offers reception the choice to request revisions or confirm. [Play the MP4](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-scheduling.mp4).
+The 24-second silent excerpt shows **CintIA** inside **SGC/CDM**'s Spanish-language clinical interface (built for **TuCitaOnline**) using demonstration records. At about 18 seconds, a recurring schedule proposal shows two affected appointments and offers reception the choice to request revisions or confirm. [Play the MP4](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-scheduling.mp4).
 
 ### Audit replay · A cancellation opens a waitlist slot
 
