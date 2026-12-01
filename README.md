@@ -18,6 +18,7 @@ From the root of a local clone, run the commands below. The showcase uses only t
 
 ```sh
 python showcase.py cintia
+python showcase.py cintia --list-scenarios
 python showcase.py cintia --scenario A01
 python showcase.py rsi
 python showcase.py research
