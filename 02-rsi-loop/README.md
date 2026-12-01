@@ -45,4 +45,4 @@ flowchart TD
     I --> J
 ```
 
-The first candidate used different prerequisite-status values in the backend and React validation. Review caught the mismatch before acceptance. The evaluation counts refer to the revised candidate in cycle 010. The JSON above records the separate cycle 007 decision.
+The first candidate used different prerequisite-status values in the backend and React validation. Review caught the mismatch before acceptance. The evaluation counts refer to the revised candidate in the [cycle 010 report](examples/cycle-010.md). The [cycle 007 decision](evidence.json) covers the earlier routing change.
