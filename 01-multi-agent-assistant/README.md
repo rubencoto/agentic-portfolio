@@ -21,3 +21,20 @@ The separate analytics agent runs read-only reports with the requesting user's a
 Both the single-agent and orchestrated architectures passed 61 of 61 scripted scenarios. The single-agent route exposed 32.85 tool definitions per call on average. Delegation reduced that to 7.62. Strict schema coverage was 14 of 33 tools versus 30 of 33. The audit installs SGC test doubles and uses deterministic model responses. These figures measure routing and tool contracts in that harness.
 
 [Inspect the audit results](evidence.json)
+
+### Walkthrough · From a request to staff approval
+
+[![Staff approval in the TuCitaOnline demonstration](media/schedule-proposal.png)](media/cintia-scheduling.mp4)
+
+The 24-second silent excerpt shows the Spanish-language product interface using demonstration records. At about 18 seconds, a recurring schedule proposal shows two affected appointments and offers reception the choice to request revisions or confirm. [Play the MP4](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-scheduling.mp4).
+
+### Audit replay · A cancellation opens a waitlist slot
+
+Scenario C03 is a separate, deterministic test of the waitlist workflow. The table preserves the tool sequence as recorded by the harness.
+
+| Turn | Recorded tool calls | What the result establishes |
+| --- | --- | --- |
+| 1 | `preparar_oferta_lista_espera` → `delegar_campanas` | The campaigns workflow prepares the waitlist offer. The proposal is ready for review. |
+| 2 | `aprobar_y_ejecutar_propuesta` | The harness exercises the approval and execution path. The turn passes. |
+
+Replay these two turns from the repository root with `python showcase.py cintia --scenario C03`. Both turns used test doubles.

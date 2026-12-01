@@ -2,6 +2,10 @@
 
 I built these systems for a multispecialty clinic and its clinical management platform. Each project page follows a concrete workflow and includes evidence from the SGC implementation.
 
+[![CintIA displays a recurring schedule proposal and the staff approval button](01-multi-agent-assistant/media/schedule-proposal.png)](01-multi-agent-assistant/media/cintia-scheduling.mp4)
+
+In this TuCitaOnline product demonstration, reception can request an adjustment or approve the recurring schedule change. The screen uses demo records. [Watch the 24-second clip](https://raw.githubusercontent.com/rubencoto/agentic-portfolio/main/01-multi-agent-assistant/media/cintia-scheduling.mp4).
+
 | System | What I used it for | Evidence |
 | --- | --- | --- |
 | [CintIA](01-multi-agent-assistant/) | Patient messaging and an operations copilot for clinic staff | Side-by-side execution of the two routing architectures |
