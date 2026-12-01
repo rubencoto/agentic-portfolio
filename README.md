@@ -14,9 +14,11 @@ In this **SGC/CDM** demonstration, **CintIA** delegates a clinician-absence requ
 
 ### Explore the recorded runs
 
-From the root of a local clone, run the commands below. The showcase uses only the Python standard library, so there are no packages to install.
+The showcase uses only the Python standard library, so there are no packages to install.
 
 ```sh
+git clone https://github.com/rubencoto/agentic-portfolio.git
+cd agentic-portfolio
 python showcase.py cintia
 python showcase.py cintia --list-scenarios
 python showcase.py cintia --scenario A01
@@ -24,7 +26,11 @@ python showcase.py rsi
 python showcase.py research
 ```
 
-The scenario view prints the tool calls and outcome for each recorded turn. The RSI and research views show the original cycle decision and measured pilot results. The production implementation stays in the private SGC repository. Maintainers with an SGC checkout and its Node dependencies installed can regenerate all three evidence files with Python 3.10+:
+The scenario view prints the tool calls and outcome for each recorded turn. The RSI and research views show the original cycle decision and measured pilot results.
+
+### Regenerate evidence from SGC
+
+The production implementation stays in the private SGC repository. Maintainers with an SGC checkout and its Node dependencies installed can regenerate all three evidence files with Python 3.10+:
 
 ```sh
 python collect_evidence.py /path/to/SGC --output-dir artifacts/evidence
