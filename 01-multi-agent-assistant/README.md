@@ -18,7 +18,13 @@ The separate analytics agent runs read-only reports with the requesting user's a
 
 ### What the routing evaluation measured
 
-Both the single-agent and orchestrated architectures passed 61 of 61 scripted scenarios. The single-agent route exposed 32.85 tool definitions per call on average. Delegation reduced that to 7.62. Strict schema coverage was 14 of 33 tools versus 30 of 33. The audit installs SGC test doubles and uses deterministic model responses. These figures measure routing and tool contracts in that harness.
+| Audit metric | Single agent | Orchestrated |
+| --- | ---: | ---: |
+| Scripted scenarios passed | 61 / 61 | 61 / 61 |
+| Mean tool definitions exposed per call | 32.85 | 7.62 |
+| Tools covered by strict schemas | 14 / 33 | 30 / 33 |
+
+The audit installs SGC test doubles and uses deterministic model responses. These figures measure routing and tool contracts in that harness.
 
 [Inspect the audit results](evidence.json)
 
