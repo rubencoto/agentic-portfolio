@@ -21,4 +21,4 @@ The composite score improved 24.6%, with zero recorded conflicts, boundary viola
 
 ![Three paired bar charts show better preference matching, shorter gaps and longer waits for the selected policy](holdout.png)
 
-Patient preferences were matched more often and appointments were closer together. The average simulated patient waited longer. Each panel starts at zero and uses the native unit of its metric. The bars are calculated from the full-precision values in the published proposal. To regenerate the figure with Matplotlib installed, run `python 03-evolutionary-research-engine/plot_holdout.py` from the repository root.
+Patient preferences were matched more often and appointments were closer together. The average simulated patient waited longer. Each panel starts at zero and uses the native unit of its metric. The bars are calculated from the full-precision values in the published proposal. To regenerate the figure with Matplotlib installed, run `python 03-evolutionary-research-engine/plot_holdout.py --output holdout-preview.png` from the repository root. Omit `--output` to update the published figure.

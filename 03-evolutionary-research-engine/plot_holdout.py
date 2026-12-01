@@ -1,11 +1,18 @@
 """Render the clinic simulation figure from the published evidence (matplotlib)."""
+import argparse
 import json
 from pathlib import Path
 
+import matplotlib
+
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator
 
 folder = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--output", type=Path, default=folder / "holdout.png", help="Destination PNG path.")
+args = parser.parse_args()
 data = json.loads((folder / "evidence.json").read_text(encoding="utf-8"))
 metrics = [
     ("preference_match_rate", "Preferences matched", "% of appointments", 100, 2),
@@ -28,4 +35,4 @@ for ax, (key, title, units, scale, digits) in zip(axes, metrics):
     ax.grid(axis="y", alpha=.15)
     ax.set_axisbelow(True)
 fig.text(.07, .055, "SGC Research Lab   /   PROB-002   /   Separate axis scale for each metric", color="#485a60")
-fig.savefig(folder / "holdout.png", dpi=160, facecolor="white")
+fig.savefig(args.output, dpi=160, facecolor="white")
